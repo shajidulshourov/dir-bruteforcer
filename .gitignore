@@ -1,0 +1,9 @@
+results/
+*.nmap
+*.gnmap
+*.xml
+__pycache__/
+*.pyc
+.env
+*.log
+*_subdomains.txt
